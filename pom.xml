@@ -24,7 +24,7 @@
                 <java.version>11</java.version>
                 <junit.version>4.13.1</junit.version>
                 <json.version>20250107</json.version>
-                <log4j2.version>2.24.3</log4j2.version>
+                <log4j2.version>2.25.3</log4j2.version>
                 <adldap.version>1.4</adldap.version>
                 <javax.servlet>6.1.0</javax.servlet>
                 <!-- Maven Plugins -->
